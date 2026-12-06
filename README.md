@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Tahir Khan.  
-- 👀 I’m interested in robotics,digital electronics,automation,AI ,ML.
-- 🌱 I’m an Electronics and communication engineering student at VIT Vellore.
+- 👀 I’m interested in robotics,Embedded systems, digital electronics,automation,AI ,ML.
+- 🌱 I’m an Electronics and communication engineering graduate from VIT Vellore.
   
 
 <!---
